@@ -1,0 +1,44 @@
+{
+  "model": "dinocut",
+  "thresholds": {
+    "t_low": 0.6,
+    "t_high": 0.68,
+    "gap": 0.03
+  },
+  "dev": {
+    "photos_in_base": 29,
+    "photos_not_in_base": 9,
+    "top1": 0.759,
+    "top3": 0.793,
+    "found_ok": 0.655,
+    "wrong_single": 0.0,
+    "reject_ok": 0.889,
+    "counts": {
+      "ok_single": 18,
+      "ok_amb": 1,
+      "wrong_single": 0,
+      "wrong_amb": 1,
+      "missed": 9,
+      "ok_reject": 8,
+      "false_found": 1
+    }
+  },
+  "test": {
+    "photos_in_base": 29,
+    "photos_not_in_base": 9,
+    "top1": 0.828,
+    "top3": 0.897,
+    "found_ok": 0.69,
+    "wrong_single": 0.0,
+    "reject_ok": 0.889,
+    "counts": {
+      "ok_single": 11,
+      "ok_amb": 9,
+      "wrong_single": 0,
+      "wrong_amb": 0,
+      "missed": 9,
+      "ok_reject": 8,
+      "false_found": 1
+    }
+  }
+}
